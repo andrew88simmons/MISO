@@ -24,7 +24,7 @@ import "../../interfaces/IMisoFarm.sol";
 // MISO Update - Dev tips parameterised
 // MISO Update - Replaced owner with access controls
 
-contract MasterChef is IMisoFarm {
+contract MasterChef is IMisoFarm, AccessControl {
     using SafeMath for uint256;
     using SafeERC20 for IERC20;
 
